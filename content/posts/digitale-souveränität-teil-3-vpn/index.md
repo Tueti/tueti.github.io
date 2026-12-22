@@ -24,7 +24,7 @@ VPN-Anbieter tauchen immer häufiger als Sponsoren von Tech-Influencern auf: Nor
 
 > Große Tech-Unternehmen, Behörden und Datenbroker verwenden Cookies, Skripte, Browser-Fingerprinting und andere Methoden von Dritten, um Sie online zu identifizieren und zu verfolgen. Deshalb reicht ein VPN für den Datenschutz nicht aus und Sie benötigen zusätzlich einen datenschutzorientierten Browser.
 >
-> *<cite>Quelle: [Mullvad](https://mullvad.net/de/browser)</cite>*
+> *Quelle: [Mullvad](https://mullvad.net/de/browser)*
 
 Diese Meinung vertrete ich ebenfalls und deshalb wollte ich das Thema *VPN* erst angehen, nachdem ich die [Wahl eines datenschutzorientierten Browsers](/digitale-souveraenitaet-teil-2-weg-von-chrome/) beschrieben habe.
 
