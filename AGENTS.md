@@ -29,6 +29,14 @@ Use Hugo Extended; CI currently builds with version `0.164.0`. A push to `main` 
 - **Never commit, merge, edit files or push directly on GitHub** (web UI, `gh`, GitHub MCP or a `github` remote). Anything written there is overwritten by the next mirror sync.
 - If the deploy does not start after a push, check the push mirror status in Forgejo (repository settings → mirror settings) before touching GitHub.
 
+## Branches & PR Approval
+
+- `draft` is the permanent integration branch. `main` is the production branch. Keep both locally and on Forgejo, including after a release. The branch name `draft` is independent of Hugo's `draft` front matter.
+- Fetch `origin` and start each task on a short-lived branch (`feat/…`, `fix/…` or `chore/…`) from `origin/draft`. Push the work branch and open a Forgejo PR targeting `draft`.
+- **Christian reviews, approves and merges every PR, including PRs into `draft`.** Leave PRs open for him. Only approve, merge or enable auto-merge if Christian explicitly authorizes that action for the PRs in question. Permission to open a PR does not grant permission to merge it.
+- After verifying a PR was merged, delete only its short-lived work branch locally and on Forgejo. Never delete `draft` when merging a release PR.
+- Bundle changes for publication in one Forgejo PR from `draft` to `main`. After the release, fast-forward `draft` to the merged `main` commit if possible. If the branches have diverged, preserve new work and open a synchronization PR from `main` to `draft`. Never force-push either branch.
+
 ## Content, Style & Naming Conventions
 
 Use lowercase, hyphen-separated directory names and URL slugs, for example `content/posts/mein-neuer-beitrag/`. Write posts in German and follow neighboring YAML front matter. Include `author`, `title`, `slug`, `date`, `draft`, `description`, `summary`, `tags`, `categories`, `series`, and a `cover` block when applicable. New articles remain drafts until explicitly ready. Prefer WebP images, descriptive lowercase filenames, meaningful alt text, and relative paths within the page bundle.
