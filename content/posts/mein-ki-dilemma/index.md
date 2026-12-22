@@ -3,7 +3,7 @@ author: ["Chrischi"]
 title: "Mein KI-Dilemma – Claude, ChatGPT oder private KI?"
 slug: "claude-chatgpt-oder-private-ki"
 date: "2026-12-22"
-draft: true
+draft: false
 description: "Warum ich trotz lokaler KI auf dem Mac und Proton Lumo immer wieder Claude und ChatGPT nutze und was mich beim Datenschutz daran stört."
 summary: "Ich will Big Tech weniger über mich verraten und lasse ausgerechnet Claude und ChatGPT an mein Heimnetz, meine Fotos und meine Dokumente. Warum mir der Wechsel zu Protons Lumo oder lokaler KI auf dem Mac so schwerfällt, beschreibe ich hier."
 ShowToc: true
