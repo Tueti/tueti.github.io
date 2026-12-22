@@ -9,7 +9,7 @@ summary: "Die Diskussion darum, welche KI die beste ist, verfehlt meist den eige
 ShowToc: true
 TocOpen: false
 tags: ["Web App", "KI", "CLI", "Cursor", "ChatGPT", "Claude", "Gemini"]
-categories: ["Tech Tipps"]
+categories: ["Tech Tipps", "Künstliche Intelligenz"]
 cover:
   image: featured-image.webp
   caption: "Erstellt von Nanobanana/Gemini"

@@ -9,7 +9,7 @@ summary: "Claude Code lebt bei mir in einem Docker-Container auf dem NAS — mit
 ShowToc: true
 TocOpen: false
 tags: ["Claude Code", "KI", "Docker", "MCP", "tmux"]
-categories: ["Tech Tipps", "Tutorials", "Ugreen NAS"]
+categories: ["Tech Tipps", "Tutorials", "Ugreen NAS", "Künstliche Intelligenz"]
 cover:
   image: featured-image.webp
   caption: "Erstellt von Nanobanana/Gemini"
